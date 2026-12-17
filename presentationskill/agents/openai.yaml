@@ -1,0 +1,6 @@
+interface:
+  display_name: "presentationskill"
+  short_description: "参考驱动地重做科研 PPT、图表与架构，并打磨动态演示、解说和声音"
+  default_prompt: "使用 $presentationskill 制作或打磨这份科研演示：读全相关上下文与图例，按交付形态组织图表或分镜，检查公式字体、密度、信息量与重叠，并实际查看成品。"
+policy:
+  allow_implicit_invocation: true

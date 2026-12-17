@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.venv/
+*.zip
+*.pptx
+*.pdf
+*.mp4
+*.excalidraw
+*.log
+presentationskill/scripts/output/
+presentationskill/scripts/assets/
+presentationskill/scripts/review/

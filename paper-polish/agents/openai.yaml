@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Polish · 论文叙事与视觉精修"
+  short_description: "分层优化正文行文、表格与图形，以真实 before/after 检查完成自然、流畅的论文精修"
+  default_prompt: "使用 $paper-polish，先确认最新稿和本轮范围，按正文、table、figure 分支优化论文，并用实际页面和 before/after 检查效果。"
